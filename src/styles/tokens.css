@@ -1,0 +1,43 @@
+:root {
+  /* Warm Neutral Surfaces */
+  --bg-cream: #fffbf5;
+  --bg-sand: #f5efe6;
+  --bg-card: #ffffff;
+  --bg-hero: #1b1325;
+
+  /* Ink & Contrast */
+  --ink-primary: #1b1325;
+  --ink-secondary: #524663;
+  --ink-muted: #6e6180;
+  --ink-on-dark: #fffbf5;
+  --ink-on-dark-muted: #d4cadf;
+
+  /* Coordinated Creative-Tech Accents (Zero Navy / Sky Blue / Cyan) */
+  --accent-violet: #6d28d9;
+  --accent-violet-soft: #f2ebff;
+  --accent-coral: #ff5a4e;
+  --accent-coral-soft: #ffeceb;
+  --accent-orange: #ff7a1a;
+  --accent-orange-soft: #fff1e5;
+  --accent-magenta: #db2777;
+  --accent-magenta-soft: #fce8f3;
+  --accent-lime: #b7eb34;
+  --accent-lime-soft: #f4fbe0;
+  --accent-yellow: #facc15;
+  --accent-yellow-soft: #fef9db;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', ui-sans-serif, sans-serif;
+  --font-body: 'Manrope', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.375rem;
+  --radius-xl: 1.75rem;
+
+  --shadow-card: 0 10px 30px -12px rgba(27, 19, 37, 0.12);
+  --shadow-offset: 4px 4px 0px #1b1325;
+  --shadow-offset-lg: 6px 6px 0px #1b1325;
+}

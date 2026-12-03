@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+@import './styles/tokens.css';
+
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, sans-serif;
+  --font-display: 'Space Grotesk', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--bg-cream);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-weight: 500;
+    line-height: 1.65;
+    background-color: var(--bg-cream);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  .font-mono-label {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 3px solid var(--accent-coral);
+    outline-offset: 3px;
+  }
+}
+
+/* Tactile creative-tech surface utilities */
+.studio-card {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--ink-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-offset);
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.studio-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: var(--shadow-offset-lg);
+}
+
+.studio-pill {
+  border: 1.5px solid var(--ink-primary);
+  box-shadow: 2px 2px 0px var(--ink-primary);
+}
+
+/* Subtle dot-grid texture for warm editorial contrast */
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(27, 19, 37, 0.11) 1.25px, transparent 1.25px);
+  background-size: 22px 22px;
+}
+
+.bg-dot-pattern-dark {
+  background-image: radial-gradient(rgba(255, 251, 245, 0.14) 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+/* Scroll reveal animation */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .studio-card,
+  .studio-card:hover {
+    transform: none;
+    transition: none;
+  }
+}
