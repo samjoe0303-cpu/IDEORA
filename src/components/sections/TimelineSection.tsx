@@ -14,7 +14,7 @@ export function TimelineSection() {
           <SectionHeader
             eyebrow="Important Dates & Timeline"
             title="Mark these five official milestones on your school calendar."
-            description="Keep track of key submission, announcement, presentation, and Open Day dates from December 2026 through April 2027."
+            description="Keep track of key submission, announcement, presentation, and Open Day dates from January 2027 through April 2027."
             accentHex="#FACC15"
             textOnAccent="#1B1325"
           />

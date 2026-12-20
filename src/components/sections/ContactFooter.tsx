@@ -1,5 +1,5 @@
 import { MapPin, Phone } from 'lucide-react';
-import { COORDINATORS, EVENT_META } from '../../data/eventData';
+import { COORDINATORS, EVENT_META, STUDENT_COORDINATORS_GROUP } from '../../data/eventData';
 import { BrandLockup } from '../ui/BrandMarks';
 import { RegisterButton } from '../ui/RegisterButton';
 import { ScrollReveal } from '../ui/ScrollReveal';
@@ -47,29 +47,79 @@ export function ContactFooter() {
               </div>
             </ScrollReveal>
 
-            <div className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
-              {COORDINATORS.map((coord, idx) => (
-                <ScrollReveal key={coord.id} delayMs={idx * 90}>
-                  <div className="studio-card flex h-full flex-col justify-between p-6">
+            <div className="lg:col-span-7">
+              <h3 className="font-mono-label text-xs font-semibold uppercase tracking-[0.1em] text-[#524663]">
+                Faculty Coordinators
+              </h3>
+              <div className="mt-4 grid gap-5 sm:grid-cols-2">
+                {COORDINATORS.map((coord, idx) => (
+                  <ScrollReveal key={coord.id} delayMs={idx * 90}>
+                    <div className="studio-card flex h-full flex-col justify-between p-6">
+                      <div>
+                        <span
+                          className="font-mono-label inline-block rounded-full border border-[#1B1325] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.09em] text-white"
+                          style={{ backgroundColor: coord.accentHex }}
+                        >
+                          Faculty Coordinator
+                        </span>
+                        <h4 className="mt-4 font-display text-[1.4rem] font-bold tracking-[-0.025em] text-[#1B1325]">
+                          {coord.name}
+                        </h4>
+                        <p className="mt-1 text-sm font-normal text-[#524663]">{coord.role}</p>
+                      </div>
+
+                      <a
+                        href={coord.phoneHref}
+                        className="mt-6 inline-flex items-center gap-3 rounded-xl border-[1.5px] border-[#1B1325] bg-[#F5EFE6] px-4 py-3 font-mono-label text-base font-semibold tracking-[0.02em] text-[#1B1325] transition-colors hover:bg-[#B7EB34]"
+                      >
+                        <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+                        <span>{coord.phoneDisplay}</span>
+                      </a>
+                    </div>
+                  </ScrollReveal>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* Student Coordinators Subsection */}
+          <div className="mt-14 border-t border-[#1B1325]/15 pt-12">
+            <ScrollReveal>
+              <div>
+                <h3 className="font-display text-2xl font-bold tracking-[-0.025em] text-[#1B1325] sm:text-[1.65rem]">
+                  {STUDENT_COORDINATORS_GROUP.heading}
+                </h3>
+                <p className="font-mono-label mt-1.5 inline-block rounded-full border border-[#1B1325] bg-[#F2EBFF] px-3 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-[#6D28D9]">
+                  {STUDENT_COORDINATORS_GROUP.departmentYear}
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {STUDENT_COORDINATORS_GROUP.members.map((student, idx) => (
+                <ScrollReveal key={student.id} delayMs={idx * 70}>
+                  <div className="studio-card flex h-full flex-col justify-between p-5 sm:p-6">
                     <div>
                       <span
                         className="font-mono-label inline-block rounded-full border border-[#1B1325] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.09em] text-white"
-                        style={{ backgroundColor: coord.accentHex }}
+                        style={{ backgroundColor: student.accentHex }}
                       >
-                        Faculty Coordinator
+                        Student Coordinator
                       </span>
-                      <h3 className="mt-4 font-display text-[1.4rem] font-bold tracking-[-0.025em] text-[#1B1325]">
-                        {coord.name}
-                      </h3>
-                      <p className="mt-1 text-sm font-normal text-[#524663]">{coord.role}</p>
+                      <h4 className="mt-4 font-display text-lg font-bold leading-snug tracking-[-0.02em] text-[#1B1325]">
+                        {student.name}
+                      </h4>
+                      <p className="font-mono-label mt-1 text-xs font-medium text-[#524663]">
+                        {STUDENT_COORDINATORS_GROUP.departmentYear}
+                      </p>
                     </div>
 
                     <a
-                      href={coord.phoneHref}
-                      className="mt-6 inline-flex items-center gap-3 rounded-xl border-[1.5px] border-[#1B1325] bg-[#F5EFE6] px-4 py-3 font-mono-label text-base font-semibold tracking-[0.02em] text-[#1B1325] transition-colors hover:bg-[#B7EB34]"
+                      href={student.phoneHref}
+                      className="mt-5 inline-flex items-center gap-2.5 rounded-xl border-[1.5px] border-[#1B1325] bg-[#F5EFE6] px-3.5 py-2.5 font-mono-label text-sm font-semibold tracking-[0.02em] text-[#1B1325] transition-colors hover:bg-[#B7EB34]"
                     >
                       <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-                      <span>{coord.phoneDisplay}</span>
+                      <span>{student.phoneDisplay}</span>
                     </a>
                   </div>
                 </ScrollReveal>

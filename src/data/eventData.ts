@@ -86,13 +86,13 @@ export const EVENT_META = {
   registrationFee: 'Free Registration',
   eligibilitySummary: 'Class XI & XII Students · All Streams & Boards',
   teamSummary: '3 Students (Same School) + 1 Teacher Mentor',
-  deadlineDisplay: '28 December 2026',
+  deadlineDisplay: '9 January 2027',
 };
 
 export const HERO_HIGHLIGHTS = [
   { label: 'Eligibility', value: 'Class XI & XII (All Streams & Boards)', accent: '#B7EB34', darkText: true },
   { label: 'Team Structure', value: '3 Students + 1 Teacher Mentor', accent: '#FACC15', darkText: true },
-  { label: 'Registration', value: 'Free · Closes 28 Dec 2026', accent: '#FF5A4E', darkText: false },
+  { label: 'Registration', value: 'Free · Closes 9 Jan 2027', accent: '#FF5A4E', darkText: false },
 ];
 
 export const ABOUT_CONTENT = {
@@ -248,13 +248,13 @@ export const CHALLENGE_STAGES: ChallengeStage[] = [
     stageNumber: 'STAGE 01',
     title: 'Online Registration & Idea Submission',
     mode: 'Online Submission',
-    dateLabel: 'Deadline: 28 December 2026',
+    dateLabel: 'Last Date: 9 January 2027',
     summary:
       'Form a 3-student team with your teacher mentor, select one of the six innovation tracks, and submit your problem statement and proposed idea online via the official registration form.',
     highlights: [
       'Register free through the official Google Form',
       'Select your primary Innovation Track (1 to 6)',
-      'Shortlist announced on 7 January 2027',
+      'Shortlisted teams announced on 11 January 2027',
     ],
     accentHex: '#6D28D9',
     accentSoft: '#F2EBFF',
@@ -269,7 +269,7 @@ export const CHALLENGE_STAGES: ChallengeStage[] = [
     highlights: [
       'Structured online presentation by student teams',
       'Expert feedback to refine prototypes for the finale',
-      'Finalists announced on 10 February 2027',
+      'Finalist announcement on 10 February 2027',
     ],
     accentHex: '#FF7A1A',
     accentSoft: '#FFF1E5',
@@ -294,44 +294,44 @@ export const CHALLENGE_STAGES: ChallengeStage[] = [
 export const TIMELINE_MILESTONES: TimelineMilestone[] = [
   {
     id: 'deadline',
-    date: '28 December 2026',
-    title: 'Registration & Stage 1 Submission Closes',
-    description: 'Last date for teams (3 students + 1 teacher mentor) to complete free online registration and idea submission.',
-    badge: 'Stage 1 Deadline',
+    date: '9 Jan 2027',
+    title: 'Registration & Idea Submission',
+    description: 'Last date for teams (3 students + 1 teacher mentor) to complete free online registration and Stage 1 idea submission.',
+    badge: 'Stage 1 Last Date',
     accentHex: '#FF5A4E',
     isHighlight: true,
   },
   {
     id: 'shortlist',
-    date: '7 January 2027',
-    title: 'Shortlist Announcement',
+    date: '11 Jan 2027',
+    title: 'Shortlisted Teams Announcement',
     description: 'Teams selected from Stage 1 idea submissions are announced for the online presentation round.',
     badge: 'Announcement',
     accentHex: '#6D28D9',
   },
   {
     id: 'stage-2',
-    date: '30 January 2027',
-    title: 'Stage 2: Online Idea Presentation',
-    description: 'Shortlisted teams pitch their concepts online to the review panel.',
+    date: '30 Jan 2027',
+    title: 'Online Presentation',
+    description: 'Shortlisted teams pitch their concepts online to the evaluation panel in Stage 2.',
     badge: 'Stage 2',
     accentHex: '#FF7A1A',
   },
   {
     id: 'finalists',
-    date: '10 February 2027',
-    title: 'Finalists Announcement',
-    description: 'Top finalist teams advancing to the on-campus prototype showcase are announced.',
+    date: '10 Feb 2027',
+    title: 'Finalist Announcement',
+    description: 'Top finalist teams advancing to the on-campus prototype showcase at SSMIET are announced.',
     badge: 'Announcement',
     accentHex: '#DB2777',
   },
   {
     id: 'stage-3',
-    date: '17 April 2027',
+    date: '17 Apr 2027',
     dayNote: 'Saturday',
-    title: 'Stage 3: Open Day & Offline Prototype Demo',
+    title: 'Open Day + Prototype Demonstration',
     description: 'Finalist teams demonstrate their prototypes in person at SSM Institute of Engineering and Technology (SSMIET), Dindigul.',
-    badge: 'Grand Finale',
+    badge: 'Stage 3 · Grand Finale',
     accentHex: '#B7EB34',
     isHighlight: true,
   },
@@ -480,13 +480,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'how-to-register',
     question: 'How do we register and submit our Stage 1 idea?',
     answer:
-      'Click any "Register Now" or "Register Here" button on this website to open the official Google Form and complete your team registration and Stage 1 idea submission on or before 28 December 2026.',
+      'Click any "Register Now" or "Register Here" button on this website to open the official Google Form and complete your team registration and Stage 1 idea submission on or before 9 January 2027.',
   },
   {
     id: 'stage-2-format',
     question: 'How will Stage 2 be conducted?',
     answer:
-      'Teams shortlisted on 7 January 2027 will participate in Stage 2—an Online Idea Presentation held on 30 January 2027. Teams will pitch their ideas virtually before the evaluation panel.',
+      'Teams shortlisted on 11 January 2027 will participate in Stage 2—an Online Idea Presentation held on 30 January 2027. Teams will pitch their ideas virtually before the evaluation panel.',
   },
   {
     id: 'stage-3-format',
@@ -520,3 +520,38 @@ export const COORDINATORS: CoordinatorContact[] = [
     accentHex: '#FF5A4E',
   },
 ];
+
+export const STUDENT_COORDINATORS_GROUP = {
+  heading: 'Student Coordinators',
+  departmentYear: 'II YEAR – CSE',
+  members: [
+    {
+      id: 'samson-joseph',
+      name: 'P. Samson Joseph',
+      phoneDisplay: '8667221671',
+      phoneHref: 'tel:+918667221671',
+      accentHex: '#6D28D9',
+    },
+    {
+      id: 'subasan',
+      name: 'S. Subasan',
+      phoneDisplay: '90437 39443',
+      phoneHref: 'tel:+919043739443',
+      accentHex: '#FF7A1A',
+    },
+    {
+      id: 'vaanadhi-kaarthihaa',
+      name: 'M. Vaanadhi Kaarthihaa',
+      phoneDisplay: '96007 56413',
+      phoneHref: 'tel:+919600756413',
+      accentHex: '#DB2777',
+    },
+    {
+      id: 'thanuja',
+      name: 'V. Thanuja',
+      phoneDisplay: '+91 88700 54473',
+      phoneHref: 'tel:+918870054473',
+      accentHex: '#FF5A4E',
+    },
+  ],
+};

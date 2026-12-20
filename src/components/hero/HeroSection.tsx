@@ -148,7 +148,7 @@ export function HeroSection() {
                     Stage 1 Deadline
                   </span>
                   <span className="font-display text-xs font-semibold tracking-[-0.01em] text-[#FFFBF5]">
-                    28 December 2026
+                    {EVENT_META.deadlineDisplay}
                   </span>
                 </div>
               </div>
