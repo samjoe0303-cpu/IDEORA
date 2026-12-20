@@ -2,7 +2,7 @@ import { HeroSection } from './components/hero/HeroSection';
 import { Navbar } from './components/layout/Navbar';
 import { AboutSection } from './components/sections/AboutSection';
 import { AwardsSection } from './components/sections/AwardsSection';
-import { ContactFooter } from './components/sections/ContactFooter';
+import { CoordinatorsSection, Footer } from './components/sections/ContactFooter';
 import { EligibilitySection } from './components/sections/EligibilitySection';
 import { FaqSection } from './components/sections/FaqSection';
 import { RegistrationBanner } from './components/sections/RegistrationBanner';
@@ -21,13 +21,14 @@ export function App() {
         <TracksSection />
         <EligibilitySection />
         <StagesSection />
+        <CoordinatorsSection />
         <TimelineSection />
         <AwardsSection />
         <WhyParticipateSection />
         <FaqSection />
         <RegistrationBanner />
       </main>
-      <ContactFooter />
+      <Footer />
     </div>
   );
 }

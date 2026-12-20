@@ -15,14 +15,12 @@ const FOOTER_LINKS = [
   { label: 'FAQ', href: '#faq' },
 ];
 
-export function ContactFooter() {
+export function CoordinatorsSection() {
   return (
-    <>
-      {/* Section 11: Contact Information */}
-      <section
-        id="contact"
-        className="border-t-[1.5px] border-[#1B1325] bg-[#FFFBF5] py-16 sm:py-24"
-      >
+    <section
+      id="contact"
+      className="border-t-[1.5px] border-[#1B1325] bg-[#FFFBF5] py-16 sm:py-24"
+    >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
             <ScrollReveal className="lg:col-span-5">
@@ -128,9 +126,12 @@ export function ContactFooter() {
           </div>
         </div>
       </section>
+  );
+}
 
-      {/* Institutional Footer */}
-      <footer className="border-t-2 border-[#1B1325] bg-[#1B1325] text-[#FFFBF5]">
+export function Footer() {
+  return (
+    <footer className="border-t-2 border-[#1B1325] bg-[#1B1325] text-[#FFFBF5]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <div className="grid gap-8 md:grid-cols-12 md:items-center">
             <div className="md:col-span-6">
@@ -170,6 +171,5 @@ export function ContactFooter() {
           </div>
         </div>
       </footer>
-    </>
   );
 }
